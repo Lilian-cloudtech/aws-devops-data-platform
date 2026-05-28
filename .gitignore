@@ -1,0 +1,12 @@
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfvars
+*.tfplan
+.env
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.pyc
